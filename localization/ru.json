@@ -303,6 +303,8 @@
   "This plist belongs to another device and cannot be imported.": "Идентификаторы в plist не совпадают с этим устройством. Импорт невозможен.",
   "This plist does not contain enough device identifiers to verify ownership.": "В plist недостаточно идентификаторов для проверки принадлежности устройству.",
   "Additional Options": "Дополнительные параметры",
+  "Experimental Mainland China Restriction Removal": "Экспериментальное снятие ограничения материкового Китая (eSIM, аудио FaceTime в 27.3)",
+  "Experimental. Turns off the mainland China green-tea restriction used for eSIM and FaceTime audio on iOS 27.3. eSIM hardware is still required. Restart to apply.": "Экспериментально. Отключает ограничение green-tea материкового Китая для eSIM и аудио FaceTime в iOS 27.3. Аппаратная поддержка eSIM по-прежнему нужна. Перезагрузите устройство.",
   "MG Control": "Управление MG",
   "Read MobileGestalt in Tools, or share this device's plist to GestaltX.": "Считайте MobileGestalt в разделе инструментов или отправьте plist этого устройства в GestaltX.",
   "This plist has been verified for this device. Import it?": "Этот plist проверен для данного устройства. Импортировать?",

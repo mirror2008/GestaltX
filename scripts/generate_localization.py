@@ -370,6 +370,8 @@ This device's identity could not be verified. Read MobileGestalt on this device 
 This plist belongs to another device and cannot be imported.	此 plist 的设备标识与本机不符，无法导入。
 This plist does not contain enough device identifiers to verify ownership.	此 plist 缺少足够的设备标识，无法确认属于本机。
 Additional Options	附加选项
+Experimental Mainland China Restriction Removal	中国大陆限制的试验性移除（eSIM、27.3 版 FaceTime 音频）
+Experimental. Turns off the mainland China green-tea restriction used for eSIM and FaceTime audio on iOS 27.3. eSIM hardware is still required. Restart to apply.	试验性功能。关闭国行 green-tea 限制，用于 eSIM 和 27.3 版 FaceTime 音频。设备仍需具备 eSIM 硬件。重启后生效。
 MG Control	MG 控制
 Read MobileGestalt in Tools, or share this device's plist to GestaltX.	在工具中读取 MobileGestalt，或将本机 plist 分享到 GestaltX。
 This plist has been verified for this device. Import it?	已核验此 plist 属于本机，是否导入？

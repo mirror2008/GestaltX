@@ -2,6 +2,14 @@
 
 English | [简体中文](CHANGELOG_ZH-CN.md)
 
+## [1.1.3] - 2026-12-12
+
+Build `12122010`.
+
+### Changed
+
+- **Device → Presets** shows Experimental Mainland China Restriction Removal. Enable turns off the cached green-tea pair used for eSIM and FaceTime audio on iOS 27.3. WAPI stays hidden until the About version string is tapped ten times.
+
 ## [1.1.2] - 2026-12-12
 
 Build `12121930`.

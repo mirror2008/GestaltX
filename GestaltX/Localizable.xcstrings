@@ -23553,6 +23553,134 @@
         }
       }
     },
+    "Experimental Mainland China Restriction Removal": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Experimental Mainland China Restriction Removal"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中国大陆限制的试验性移除（eSIM、27.3 版 FaceTime 音频）"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminación experimental de la restricción de China continental (eSIM y audio de FaceTime en 27.3)"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف آزمایشی محدودیت چین قاره‌ای (eSIM، صدای FaceTime در ۲۷.۳)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中国本土制限の実験的な解除（eSIM、27.3 の FaceTime オーディオ）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "중국 본토 제한의 실험적 제거(eSIM, 27.3 FaceTime 오디오)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспериментальное снятие ограничения материкового Китая (eSIM, аудио FaceTime в 27.3)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gỡ thử nghiệm hạn chế Trung Quốc đại lục (eSIM, âm thanh FaceTime trên 27.3)"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中國大陸限制的試驗性移除（eSIM、27.3 版 FaceTime 音訊）"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中國大陸限制的試驗性移除（eSIM、27.3 版 FaceTime 音訊）"
+          }
+        }
+      }
+    },
+    "Experimental. Turns off the mainland China green-tea restriction used for eSIM and FaceTime audio on iOS 27.3. eSIM hardware is still required. Restart to apply.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Experimental. Turns off the mainland China green-tea restriction used for eSIM and FaceTime audio on iOS 27.3. eSIM hardware is still required. Restart to apply."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "试验性功能。关闭国行 green-tea 限制，用于 eSIM 和 27.3 版 FaceTime 音频。设备仍需具备 eSIM 硬件。重启后生效。"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Experimental. Desactiva la restricción green-tea de China continental usada para eSIM y el audio de FaceTime en iOS 27.3. El hardware eSIM sigue siendo necesario. Reinicia para aplicar."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آزمایشی. محدودیت green-tea چین قاره‌ای را برای eSIM و صدای FaceTime در iOS 27.3 خاموش می‌کند. سخت‌افزار eSIM همچنان لازم است. برای اعمال، دستگاه را راه‌اندازی مجدد کنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実験的機能です。中国本土の green-tea 制限を解除します。eSIM と 27.3 の FaceTime オーディオに対応します。eSIM ハードウェアは別途必要です。再起動後に反映されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "실험적 기능입니다. 중국 본토 green-tea 제한을 끕니다. eSIM과 27.3 FaceTime 오디오에 해당합니다. eSIM 하드웨어는 여전히 필요합니다. 재시동 후 적용됩니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспериментально. Отключает ограничение green-tea материкового Китая для eSIM и аудио FaceTime в iOS 27.3. Аппаратная поддержка eSIM по-прежнему нужна. Перезагрузите устройство."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thử nghiệm. Tắt hạn chế green-tea của Trung Quốc đại lục dùng cho eSIM và âm thanh FaceTime trên iOS 27.3. Vẫn cần phần cứng eSIM. Khởi động lại để áp dụng."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "試驗性功能。關閉國行 green-tea 限制，用於 eSIM 和 27.3 版 FaceTime 音訊。裝置仍需具備 eSIM 硬體。重新啟動後生效。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "試驗性功能。關閉國行 green-tea 限制，用於 eSIM 和 27.3 版 FaceTime 音訊。裝置仍需具備 eSIM 硬體。重新啟動後生效。"
+          }
+        }
+      }
+    },
     "MG Control": {
       "localizations": {
         "en": {

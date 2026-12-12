@@ -146,7 +146,7 @@ final class GestaltManager: ObservableObject {
     }
 
     func stageCacheOption(_ choice: CacheOptionChoice) {
-        guard additionalOptionsUnlocked, !isBusy, var document = working, let snapshot else { return }
+        guard !isBusy, var document = working, let snapshot else { return }
         do {
             let flags: CachedOptionFlags
             switch choice {

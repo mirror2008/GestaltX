@@ -303,6 +303,8 @@
   "This plist belongs to another device and cannot be imported.": "このplistは別のデバイスのもので、読み込めません。",
   "This plist does not contain enough device identifiers to verify ownership.": "このplistには所有権を確認するためのデバイス識別子が十分に含まれていません。",
   "Additional Options": "その他のオプション",
+  "Experimental Mainland China Restriction Removal": "中国本土制限の実験的な解除（eSIM、27.3 の FaceTime オーディオ）",
+  "Experimental. Turns off the mainland China green-tea restriction used for eSIM and FaceTime audio on iOS 27.3. eSIM hardware is still required. Restart to apply.": "実験的機能です。中国本土の green-tea 制限を解除します。eSIM と 27.3 の FaceTime オーディオに対応します。eSIM ハードウェアは別途必要です。再起動後に反映されます。",
   "MG Control": "MGコントロール",
   "Read MobileGestalt in Tools, or share this device's plist to GestaltX.": "ツールでMobileGestaltを読み取るか、このデバイスのplistをGestaltXに共有してください。",
   "This plist has been verified for this device. Import it?": "このplistはこのデバイス用に検証済みです。読み込みますか？",

@@ -2,6 +2,14 @@
 
 English | [简体中文](CHANGELOG_ZH-CN.md)
 
+## [1.1.2] - 2026-12-12
+
+Build `12121930`.
+
+### Changed
+
+- Additional Options and the WAPI row in **Device → Presets** stay hidden until the About version string is tapped ten times.
+
 ## [1.1.1] - 2026-11-14
 
 Build `11140102`.

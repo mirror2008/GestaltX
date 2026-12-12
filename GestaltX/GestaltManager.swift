@@ -33,6 +33,8 @@ final class GestaltManager: ObservableObject {
     @Published var subtype = 0
     @Published private(set) var wapiChoice: WAPIChoice = .keep
     @Published private(set) var cacheOptionChoice: CacheOptionChoice = .keep
+    @Published private(set) var additionalOptionsUnlocked = false
+    func unlockAdditionalOptions() { additionalOptionsUnlocked = true }
     private let files: GestaltFileStore
     private var exploitLogObserver: NSObjectProtocol?
 
@@ -144,7 +146,7 @@ final class GestaltManager: ObservableObject {
     }
 
     func stageCacheOption(_ choice: CacheOptionChoice) {
-        guard !isBusy, var document = working, let snapshot else { return }
+        guard additionalOptionsUnlocked, !isBusy, var document = working, let snapshot else { return }
         do {
             let flags: CachedOptionFlags
             switch choice {
@@ -159,7 +161,7 @@ final class GestaltManager: ObservableObject {
     }
 
     func stageWAPI(_ choice: WAPIChoice) {
-        guard !isBusy, var document = working, let snapshot else { return }
+        guard additionalOptionsUnlocked, !isBusy, var document = working, let snapshot else { return }
         do {
             let value: Bool
             switch choice {

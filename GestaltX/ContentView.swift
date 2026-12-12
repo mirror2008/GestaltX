@@ -211,6 +211,7 @@ struct ContentView: View {
                 showsChanges = true
             }
             if arguments.contains("--preview-cache-option") {
+                model.unlockAdditionalOptions()
                 model.stageCacheOption(.enable)
             }
             if let flag = arguments.firstIndex(of: "--preview-category"), arguments.indices.contains(flag + 1) {
@@ -546,7 +547,7 @@ struct CategoryView: View {
                     }
                     }
                 }
-                if category == .device {
+                if category == .device && model.additionalOptionsUnlocked {
                     AdditionalOptionsRow()
                     WAPIPresetRow()
                 }
